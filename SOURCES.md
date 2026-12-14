@@ -14,3 +14,8 @@ Fonte principal: `GUIA D&D.pdf`, 315 páginas. O sumário está na página PDF 4
 `SITE LISTA DE MAGIAS.docx`: contém link https://avribacki.gitlab.io/magias5e/ (disponibilidade externa não verificada).
 
 A classificação oficial acima se refere aos produtos de origem identificados, não à autenticidade/autorização de distribuição dos arquivos. Nenhuma cópia integral dos livros foi adicionada à entrega. Coloque seus arquivos em `materiais/` para consulta local.
+
+
+## Acesso aos documentos
+
+Os dez PDFs recebidos no pacote de materiais estão disponíveis em `assets/docs/` e ligados ao acervo da aplicação. Os links abrem em nova guia; as referências verificadas para o Guia D&D e para Kobold no Monstros do Multiverso incluem a página PDF correspondente. Os demais PDFs abrem na primeira página pelo acervo e não representam referências bibliográficas já verificadas.

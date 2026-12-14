@@ -6,7 +6,8 @@ Aplicação estática sem build, banco de dados ou dependências externas. Abra 
 O script PUBLICAR-GITHUB.bat requer Git e GitHub CLI (`gh`) instalados no Windows e conta autenticada. Cria um repositório público novo `marcoszhp/grimorio-dnd` e ativa Pages na raiz da main. Se o nome já existir, o script interrompe antes de alterar o repositório. Se a API de Pages não permitir a ativação, use Settings > Pages > Deploy from a branch > main > /(root) > Save. Não há publicação efetiva até que o comando seja executado com sucesso.
 
 ## Materiais
-Esta versão pública não contém os PDFs ou imagens originais do formulário. Use o seletor de arquivo do navegador para abrir PDFs pessoais nas páginas referenciadas. A ficha usa um esquema próprio baseado nos campos mapeados; na tela Ficha interativa é possível carregar uma imagem pessoal de cada página (por exemplo, as imagens page1.png, page2.png e page3.png do pacote local). Os arquivos selecionados não são enviados ao servidor, e precisam ser selecionados novamente ao recarregar. O preenchimento do PDF original continua disponível apenas no pacote local experimental.
+
+Os documentos em PDF ficam em `assets/docs/`. As referências da interface abrem o documento em outra guia e usam `#page=N` para indicar a página correspondente. A ficha automática original também pode ser aberta pelo acervo. Os materiais permanecem separados do código e não são modificados.
 
 ## Limitações
 A biblioteca e auditoria bibliográfica são parciais. As regras de criação complexas e multiclasse precisam de validação adicional. Os exemplos não são fichas totalmente validadas. Veja RULES.md e SOURCES.md. Os testes do motor podem ser executados com `node tests.js`.
