@@ -1,0 +1,9 @@
+*.pdf
+*.zip
+materiais/
+.env*
+node_modules/
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
+assets/*.webp

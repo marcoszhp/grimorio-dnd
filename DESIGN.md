@@ -1,0 +1,2 @@
+# Design
+Grimório editorial: grafite, marfim, dourado envelhecido e vinho como acento. Georgia para títulos e fontes de sistema para leitura. Hierarquia clara, navegação em seis modos, barra de progresso e ficha com áreas clicáveis posicionadas a partir das coordenadas do PDF, não desenhadas à mão. Layout desktop em duas colunas e móvel em coluna única. Tema claro/escuro sem dependência de fontes remotas. Sem gradientes roxos, sem animações pesadas. Próxima etapa: ampliar navegação móvel de campos, retratos originais, microinterações e revisar impressão de textos longos.
